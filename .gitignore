@@ -1,0 +1,24 @@
+# Unreal Engine - dossiers générés
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/
+Plugins/*/Binaries/
+Plugins/*/Intermediate/
+
+# IDE / Visual Studio
+.vs/
+.idea/
+.vscode/
+*.sln
+*.VC.db
+*.opensdf
+*.sdf
+*.suo
+*.opendb
+
+# Système
+Thumbs.db
+Desktop.ini
+.DS_Store
