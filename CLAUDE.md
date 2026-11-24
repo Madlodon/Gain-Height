@@ -10,15 +10,30 @@ Toujours répondre en **français**.
   serveur `http://127.0.0.1:8000/mcp`). **L'éditeur Unreal doit être ouvert.**
 - Claude ne peut pas juger le jeu en jouant, surtout le *game feel*. À la fin d'une tâche, donner à
   Madlodon des étapes de test précises (quoi faire, quoi observer) et attendre sa validation.
-- **Un commit par fonctionnalité**, seulement après la validation de Madlodon. Fermer Unreal ou
-  sauvegarder tous les assets (`Save All`) avant le commit. Ne pas pousser sans que Madlodon le
-  demande.
+- Committer seulement après la validation de Madlodon (voir « Git et GitHub » plus bas).
 - Une fonctionnalité à la fois ; ne pas commencer la suivante sans le feu vert de Madlodon.
-- `gh` n'est pas dans le PATH : utiliser `C:\Program Files\GitHub CLI\gh.exe`.
 - Réutiliser ce que le moteur et le template fournissent déjà (`BP_ThirdPersonCharacter`,
   `CharacterMovementComponent`, `IA_Move`/`IA_Jump`/`IA_Look`, `IMC_Default`, meshes de
   `LevelPrototyping`) ; ne pas recréer ce qui existe.
 - Importer des assets externes (packs, musiques, sons) demande l'**approbation de Madlodon**.
+
+## Git et GitHub
+- **Plusieurs petits commits**, jamais un seul gros commit : découper le travail d'une
+  fonctionnalité en étapes logiques (ex. ajout d'un composant, puis de sa logique, puis du réglage
+  des valeurs), chacune dans son propre commit.
+- Messages **courts et concis**, en anglais, au format *Conventional Commits* :
+  `<type>: <description>` (description à l'impératif, en minuscules, sans point final, ~50
+  caractères max). Ajouter un corps seulement si le *pourquoi* n'est pas évident.
+- Types : `feat:` (nouvelle fonctionnalité), `fix:` (correction), `refactor:` (réorganisation sans
+  changer le comportement), `tweak:` (ajustement de valeurs / *game feel*), `chore:` (config,
+  projet, dépendances), `docs:` (documentation, `CLAUDE.md`), `asset:` (ajout/import d'assets).
+  Ex. : `feat: add coyote time to climber jump`, `tweak: raise JumpBufferTime to 0.15`.
+- **Aucune attribution à Claude** : pas de ligne `Co-Authored-By: Claude…` dans les commits, pas
+  de mention « Generated with Claude Code » dans les PR ou issues. Madlodon doit être le seul
+  auteur visible sur GitHub.
+- Committer seulement après la validation de Madlodon. Fermer Unreal ou sauvegarder tous les
+  assets (`Save All`) avant de committer. Ne pas pousser sans que Madlodon le demande.
+- `gh` n'est pas dans le PATH : utiliser `C:\Program Files\GitHub CLI\gh.exe`.
 
 ## Le jeu (résumé du GDD)
 Plateformer 3D de précision / escalade, dans l'esprit de *Only Up!* : grimper une tour géante
