@@ -68,4 +68,4 @@ D'autres modèles 3D (avion de fin, tapis roulant, torches) ont été créés da
 projet ; leurs fichiers sources sont dans `SourceArt/`.
 
 Développé avec l'aide de [Claude](https://claude.com/claude-code) (Anthropic), qui a contribué à
-construire les Blueprints, les niveaux et les outils du projet dans l'éditeur Unreal.
+construire des Blueprints, des niveaux et des outils du projet dans l'éditeur Unreal.
